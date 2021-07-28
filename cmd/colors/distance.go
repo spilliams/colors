@@ -1,4 +1,4 @@
-package distance
+package main
 
 import (
 	"fmt"
@@ -7,7 +7,7 @@ import (
 	"github.com/spilliams/colors/pkg/color"
 )
 
-func NewCmd() *cobra.Command {
+func newDistanceCmd() *cobra.Command {
 	return &cobra.Command{
 		Use:     "distance A B",
 		Aliases: []string{"d"},

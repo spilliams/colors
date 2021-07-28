@@ -1,4 +1,4 @@
-package contrastratio
+package main
 
 import (
 	"bufio"
@@ -20,7 +20,7 @@ const (
 	outFileRowSeparator    = "\n"
 )
 
-func NewCmd() *cobra.Command {
+func newContrastRatioCmd() *cobra.Command {
 	var flags struct {
 		inFile             string
 		outFile            string

@@ -5,8 +5,6 @@ import (
 
 	log "github.com/sirupsen/logrus"
 	"github.com/spf13/cobra"
-	"github.com/spilliams/colors/cmd/contrastratio"
-	"github.com/spilliams/colors/cmd/distance"
 )
 
 func main() {
@@ -18,8 +16,9 @@ func main() {
 		Short: "A tool for playing with colors",
 	}
 
-	rootCmd.AddCommand(contrastratio.NewCmd())
-	rootCmd.AddCommand(distance.NewCmd())
+	rootCmd.AddCommand(newContrastRatioCmd())
+	rootCmd.AddCommand(newDistanceCmd())
+	rootCmd.AddCommand(newGenerateCmd())
 
 	if err := rootCmd.Execute(); err != nil {
 		log.Fatal(err)
