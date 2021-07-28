@@ -15,6 +15,15 @@ func NewFromRGB(name string, red, green, blue int) *Color {
 	}
 }
 
+func NewFromRGBDecimal(name string, red, green, blue float64) *Color {
+	return &Color{
+		name:  name,
+		red:   red,
+		green: green,
+		blue:  blue,
+	}
+}
+
 func NewFromHex(name, hex string) (*Color, error) {
 	if len(hex) != 6 {
 		return nil, fmt.Errorf("hex for whole color must have 6 digits")
@@ -54,6 +63,18 @@ func (c *Color) String() string {
 // Name returns the receiver's name
 func (c *Color) Name() string {
 	return c.name
+}
+
+func (c *Color) RedDecimal() float64 {
+	return c.red
+}
+
+func (c *Color) GreenDecimal() float64 {
+	return c.green
+}
+
+func (c *Color) BlueDecimal() float64 {
+	return c.blue
 }
 
 // Hex returns a hexadecimal representation of the receiver. For instance:

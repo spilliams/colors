@@ -4,7 +4,7 @@ import (
 	"fmt"
 
 	"github.com/spf13/cobra"
-	"github.com/spilliams/colors/pkg/color"
+	"github.com/spilliams/colors/src/pkg/color"
 )
 
 func newDistanceCmd() *cobra.Command {

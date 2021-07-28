@@ -1,5 +1,5 @@
 build:
-	go build -o ./bin/colors ./cmd/colors/*.go
+	go build -o ./bin/colors ./src/cmd/colors/*.go
 .PHONY: build
 
 test:

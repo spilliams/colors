@@ -1,0 +1,15 @@
+{
+	"colorMap": {
+		"white": "ffffff",
+		"black": "000000",
+    "highlight": "ff0000"
+	},
+	"generate": ["a", "b"],
+	"rules": [
+		{"fg": "a", "bg": "b", "cr": 3},
+		{"fg": "a", "bg": "black", "cr": 4.5},
+		{"fg": "b", "bg": "black", "cr": 4.5},
+    {"fg": "white", "bg": "a", "cr": 1.5},
+    {"fg": "white", "bg": "b", "cr": 1.5}
+	]
+}

@@ -10,7 +10,7 @@ import (
 
 	log "github.com/sirupsen/logrus"
 	"github.com/spf13/cobra"
-	"github.com/spilliams/colors/pkg/color"
+	"github.com/spilliams/colors/src/pkg/color"
 )
 
 const (
